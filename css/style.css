@@ -1,0 +1,129 @@
+/* ===============================
+   Colors & Text
+================================ */
+.text-fp-black {
+  color: #252425;
+}
+
+.text-orange {
+  color: #FF6000;
+}
+
+.bg-fp-black {
+  background-color: #252425;
+}
+
+.bg-orange {
+  background-color: #FFA000;
+}
+
+.bg-dark-light {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ===============================
+   Gradients
+================================ */
+.bg-linear-orange {
+  background: linear-gradient(135deg, #FFA000, #FF6000);
+}
+
+header {
+  background: linear-gradient(135deg, #6D6C6D, #242425);
+}
+
+/* ===============================
+   Borders
+================================ */
+.border-left {
+  border-left: 1px solid #000;
+}
+
+.border-gray-b {
+  border-bottom: 1px solid #928f92;
+}
+
+/* ===============================
+   Sizes
+================================ */
+.w-36 {
+  width: 36px;
+}
+
+.w-60 {
+  width: 60px;
+}
+
+.w-fit {
+  width: fit-content;
+}
+.h-4 {
+  height: 4px;
+}
+
+/* ===============================
+   Spacing
+================================ */
+.pt-100 {
+  padding-top: 100px;
+}
+
+.gapy-4 {
+  row-gap: 20px;
+}
+
+/* ===============================
+   Effects
+================================ */
+.bg-blur {
+  backdrop-filter: blur(20px);
+}
+
+/* ===============================
+   Typography
+================================ */
+.fs-7 {
+  font-size: 14px;
+}
+
+/* ===============================
+   Forms
+================================ */
+.form-control:focus {
+  border-color: #ffab19;
+  box-shadow: 0 0 0 0.20rem #FFA000;
+}
+
+/* ===============================
+   Responsive
+================================ */
+
+/* Small devices (≥576px) */
+@media (min-width: 576px) {
+}
+
+/* Medium devices (≥768px) */
+@media (min-width: 768px) {
+  .w-md-50{
+    width: 50% !important;
+  }
+}
+
+/* Large devices (≥992px) */
+@media (min-width: 992px) {
+  .border-md-end {
+    border-right: 1px solid;
+  }
+  .w-lg-25{ width: 25% !important; }
+}
+
+/* X-Large devices (≥1200px) */
+@media (min-width: 1200px) {
+  .border-xl-left {
+    border-left: 1px solid #000;
+  }
+}
+
+/* XX-Large devices (≥1400px) */
+@media (min-width: 1400px) {
+}
